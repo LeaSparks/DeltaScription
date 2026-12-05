@@ -26,7 +26,7 @@
   "emissionTexture": "BattatEmissives.png",
   "pixelTexture": "BattatSmall.png",
   "extensionProperties": {
-    "customBackground": "TVTimeBackTerrain.png",
+    "customBackground": "MikeBackground.png",
     "customAttackColor": "#ffffff",
     "customNameColor": "#ffffff",
     "customHealthColor": "#ffffff"

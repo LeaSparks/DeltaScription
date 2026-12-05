@@ -31,7 +31,7 @@ If you're using a mod manager it should just work.
 
 # Release Notes
 
-v1.7.0:
+v1.7.1:
 
 - This Mod currently features:
 
@@ -42,7 +42,6 @@ v1.7.0:
 	- Card Kingdom    |30/30 Cards| Complete!
 	- Hometown        |00/22 Cards| WIP
 	- Weird Route     |02/?? Cards| WIP
-	- Equipment       |06/60 Cards| WIP
 	- Miscellaneous   |05/?? Cards| WIP
 	- 20 new starter decks to try in this current state.
 
@@ -50,9 +49,13 @@ v1.7.0:
 
 # Patch Notes
 
-- Added new plugin for modifications to story
+- Removed equipment cards from main pool
 - ☼︎♏︎❍︎□︎❖︎♏︎♎︎ ☝︎❒︎♏︎♏︎■︎ 🏱︎♓︎❒︎♋︎⧫︎♏︎
 - Rebalanced Cards
+- Set cards that interface with Equipment cards to toggleable deck
+- Changed Equipment tribe to be toggled off if beta is disabled
+
+
 
 # Credits
 
@@ -65,6 +68,5 @@ v1.7.0:
 
 # Card List
 
-WIP
 https://github.com/LeaSparks/DeltaScription/wiki
 

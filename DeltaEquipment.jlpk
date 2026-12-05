@@ -1,7 +1,7 @@
 {
 	"Title": "DeltaScription Equipment BETA",
-	"Description": "A WIP pack of [count] cards based on Deltarune's equipment most cards are non functional or broken, switch this off.",
+	"Description": "WIP pack of [count] cards, most of which are non functional or broken, switch this off.",
 	"ModPrefix": "DeltaEquipment",
-	"PackArt": "DeltaEquipmentPack.png",
+	"PackArt": "DeltaBetaTestPack.png",
     "ValidFor": ["LeshyPack"]
 }
